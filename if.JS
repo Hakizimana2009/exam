@@ -1,0 +1,1 @@
+const age = prompt('enter your age')
